@@ -16,3 +16,10 @@ There are 3 layer in this app.
 | probably your extension | repository interface  | your library config(retrofit/room) |
 | etc...                  | etc..                 | etc...                             |
 
+
+## App Level Example
+
+| Presentation Layer             | Something in Between  | Domain Layer                      | Data Layer                         |
+| ------------------------------ | --------------------- | --------------------------------- | ---------------------------------- |
+| LoginActivity & LoginViewModel | <- LoginUseCase ->    | <- LoginRepository (interface) -> | <- LoginRepositoryImplementation   | 
+
