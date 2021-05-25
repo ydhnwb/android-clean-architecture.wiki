@@ -5,7 +5,7 @@ _Architecture_ means the overall design of the project. It’s the organization 
 _Clean architecture_ refers to organizing the project so that it’s easy to understand and easy to change as the project grows. This doesn’t happen by chance. It takes intentional planning.
 
 ## Notes
-I created this app just for example how to implement clean architecture on android. It really biased to my self preference and experience. Also, _clean architecture_ is not mandatory to do. If you feel that you/your team are taking so much benefit by implementing this design pattern, then go for it. Otherwise, don't use it or just modify to your/your team preferences.
+I created this app just for example how to implement clean architecture on android. _**It really biased to my self preference and experience. Also, _clean architecture_ is not mandatory to do. If you feel that you/your team are taking so much benefit by implementing this design pattern, then go for it. Otherwise, don't use it or just modify to your/your team preferences.**_
 
 ## Main Picture
 There are 3 layer in this app.  
