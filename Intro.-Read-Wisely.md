@@ -11,7 +11,7 @@ I created this app just for example how to implement clean architecture on andro
 There are 3 layer in this app.  
 | Presentation Layer      | Domain Layer          | Data Layer                         |
 | ----------------------- | --------------------- | ---------------------------------- |
-| your ui/view            | entity                | data source                        |
+| your ui/view            | entity                | data source, dto                   |
 | your viewmodel          | usecase               | repository implementation          |
 | probably your extension | repository interface  | your library config(retrofit/room) |
 | etc...                  | etc..                 | etc...                             |
